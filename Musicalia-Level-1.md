@@ -9,7 +9,7 @@ The player can not earn points at this stage, as it is just a test run. But once
 The music is an excerpt of the childrens tune Twinkle Twinkle little star.
 
 Score notation of the tune:
-![](https://drive.google.com/file/d/1b6yPTkGp7wNIRiv9QXX0QOixlqzuXxqV/view?usp=sharing)
+https://drive.google.com/file/d/1b6yPTkGp7wNIRiv9QXX0QOixlqzuXxqV/view?usp=sharing
 
 Image of Koreographer in Unity:
 https://drive.google.com/file/d/1cOV-a2GXrNjgBveRaRGn-o8PZ0U4WU-Z/view?usp=sharing
